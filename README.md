@@ -7,6 +7,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1470-shuffle-the-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Simulation
@@ -26,4 +27,20 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+## Greedy
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+## Sorting
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 <!---LeetCode Topics End-->
