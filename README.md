@@ -7,6 +7,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1470-shuffle-the-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1929-concatenation-of-array) |
@@ -43,4 +44,16 @@ all leetcode questions still here
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+## Binary Search
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
