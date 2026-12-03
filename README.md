@@ -9,6 +9,7 @@ all leetcode questions still here
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1470-shuffle-the-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Simulation
@@ -36,6 +37,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1029-two-city-scheduling) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 ## Hungarian Algorithm
 |  |
 | ------- |
@@ -56,4 +58,8 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+## Hash Table
+|  |
+| ------- |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 <!---LeetCode Topics End-->
