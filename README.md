@@ -25,6 +25,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -62,4 +63,8 @@ all leetcode questions still here
 |  |
 | ------- |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
