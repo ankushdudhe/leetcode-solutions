@@ -17,6 +17,7 @@ all leetcode questions still here
 | ------- |
 | [1929-concatenation-of-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -25,6 +26,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
@@ -67,4 +69,8 @@ all leetcode questions still here
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
