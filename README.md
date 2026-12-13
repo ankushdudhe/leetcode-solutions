@@ -74,4 +74,8 @@ all leetcode questions still here
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
