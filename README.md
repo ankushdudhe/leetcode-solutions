@@ -26,6 +26,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [1844-replace-all-digits-with-characters](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
