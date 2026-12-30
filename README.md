@@ -12,6 +12,7 @@ all leetcode questions still here
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1470-shuffle-the-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -27,6 +28,7 @@ all leetcode questions still here
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [1844-replace-all-digits-with-characters](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
@@ -66,6 +68,7 @@ all leetcode questions still here
 |  |
 | ------- |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/ankushdudhe/leetcode-solutions/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,4 +81,8 @@ all leetcode questions still here
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0175-combine-two-tables) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
