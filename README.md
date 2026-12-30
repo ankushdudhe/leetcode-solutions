@@ -22,6 +22,7 @@ all leetcode questions still here
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0231-power-of-two) |
 | [3360-stone-removal-game](https://github.com/ankushdudhe/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## String
 |  |
@@ -85,4 +86,12 @@ all leetcode questions still here
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ankushdudhe/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/ankushdudhe/leetcode-solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
